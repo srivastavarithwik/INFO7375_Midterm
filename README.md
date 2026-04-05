@@ -82,9 +82,7 @@ Full reasoning documented in `authors_note.md` and demonstrated in the video.
 
 ## Video
 
-[Video Link — Unlisted YouTube/Vimeo]
-
-Structure: Explain (2–3 min) → Show (5–6 min) → Try (2–3 min)
+https://youtu.be/UgjP_Me0aM8
 
 ---
 
